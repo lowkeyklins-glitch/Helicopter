@@ -1,5 +1,4 @@
 import PayPalCheckout from "./paypalcheckout";
-
 type SuccessPageProps = {
   searchParams: Promise<{ id?: string | string[] }>;
 };
