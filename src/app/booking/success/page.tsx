@@ -1,9 +1,11 @@
+import { Suspense } from "react";
 import PayPalCheckout from "./paypalcheckout";
+
 type SuccessPageProps = {
   searchParams: Promise<{ id?: string | string[] }>;
 };
 
-export default async function BookingSuccessPage({
+async function BookingSuccessContent({
   searchParams,
 }: SuccessPageProps) {
   const params = await searchParams;
@@ -73,5 +75,21 @@ export default async function BookingSuccessPage({
 
       </div>
     </main>
+  );
+}
+
+export default function BookingSuccessPage({
+  searchParams,
+}: SuccessPageProps) {
+  return (
+    <Suspense
+      fallback={
+        <main className="min-h-screen bg-[#071426] flex items-center justify-center text-white">
+          Loading your booking...
+        </main>
+      }
+    >
+      <BookingSuccessContent searchParams={searchParams} />
+    </Suspense>
   );
 }
