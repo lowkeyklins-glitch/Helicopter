@@ -1,7 +1,5 @@
 import PayPalCheckout from "./paypalcheckout";
 
-export const dynamic = "force-dynamic";
-
 type SuccessPageProps = {
   searchParams: Promise<{ id?: string | string[] }>;
 };
