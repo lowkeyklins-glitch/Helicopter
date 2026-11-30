@@ -75,7 +75,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-8 text-white/75">
-            Discover the breathtaking beauty of Denali through exclusive
+            Discover the breathtaking beauty of florida through exclusive
             helicopter journeys designed for unforgettable moments.
           </p>
 
