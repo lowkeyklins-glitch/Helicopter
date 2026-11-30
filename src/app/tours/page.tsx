@@ -4,50 +4,50 @@ import Link from "next/link";
 
 const tours = [
   {
-    id: "denali-discovery",
-    name: "Denali Discovery",
+    id: "Miami-discovery",
+    name: "Miami Discovery",
     subtitle: "A breathtaking introduction",
     duration: "45 MINUTES",
     price: 800,
     tag: "MOST POPULAR",
     image: "/images/4-slide-6.jpg",
     description:
-      "Take in spectacular views of the Alaska Range on an unforgettable scenic flight above the wilderness surrounding Denali.",
+      "Take in spectacular views of the Miami on an unforgettable scenic flight above the beaches surrounding Miami.",
     highlights: [
-      "Panoramic mountain views",
+      "Explore the vibrant beauty of Miami",
       "Scenic aerial photography opportunities",
-      "An unforgettable introduction to Denali",
+      "An unforgettable introduction to Miami",
     ],
   },
   {
-    id: "glacier-experience",
-    name: "Glacier Experience",
-    subtitle: "Into a world of ice",
+    id: "Adventure-experience",
+    name: "Adventure experience",
+    subtitle: "Spectacular ocean views",
     duration: "1 HOUR 30 MINUTES",
     price: 1600,
     tag: "SIGNATURE EXPERIENCE",
     image: "/images/4-slide-2.jpg",
     description:
-      "Discover Alaska's extraordinary glacial landscapes from the air, with sweeping views of dramatic peaks and remote wilderness.",
+      "Sour above Miami's beautiful coastline,taking in turquoise waters,golden beaches and spectacular ocean views.",
     highlights: [
-      "Spectacular glacier scenery",
+      "Colourful lifeguard towers",
       "Extended aerial exploration",
-      "Remarkable wilderness views",
+      "Remarkable Miami,s views",
     ],
   },
   {
-    id: "ultimate-denali",
-    name: "Ultimate Denali",
+    id: "ultimate-experience",
+    name: "The Ultimate experience",
     subtitle: "The extraordinary journey",
     duration: "2 HOURS",
     price: 2134,
     tag: "EXCLUSIVE JOURNEY",
     image: "/images/3-slide-5.jpg",
     description:
-      "Enjoy an extended aerial adventure designed to showcase the magnificent scale and beauty of the Denali region.",
+      "Enjoy an extended aerial adventure designed to showcase the magnificent scale and beauty of the Florida's world.",
     highlights: [
-      "Extended scenic flight",
-      "Immersive mountain landscapes",
+      "Explore Florida's islands",
+      "Remarkable natural landscapes of the Everglades from above",
       "Our longest sample experience",
     ],
   },
@@ -102,7 +102,7 @@ export default function ToursPage() {
 
             <p className="max-w-md text-sm leading-7 text-gray-600">
               Every journey offers a different perspective on the remarkable
-              beauty of Alaska. Choose the experience that inspires you.
+              beauty of Florida. Choose the experience that inspires you.
             </p>
           </div>
 
@@ -197,7 +197,7 @@ export default function ToursPage() {
 
       <section className="bg-[#0b1b2c] px-6 py-24 text-center">
         <p className="text-xs tracking-[0.35em] text-[#d8b879]">
-          YOUR ALASKAN ADVENTURE AWAITS
+          YOUR FLORIDAN ADVENTURE AWAITS
         </p>
 
         <h2 className="mx-auto mt-6 max-w-3xl text-4xl font-light sm:text-5xl">
@@ -224,7 +224,7 @@ export default function ToursPage() {
               AiR <span className="text-[#d8b879]">TOUR</span>
             </p>
             <p className="mt-2 text-sm text-white/45">
-              Extraordinary journeys above Alaska.
+              Extraordinary journeys above Florida.
             </p>
           </div>
 
