@@ -112,7 +112,7 @@ export default function Home() {
               AiR <span className="text-[#d8b879]">TOUR</span>
             </p>
             <p className="mt-3 text-sm text-white/50">
-              Extraordinary journeys above Alaska.
+              Extraordinary journeys above Florida.
             </p>
           </div>
 
@@ -120,7 +120,7 @@ export default function Home() {
             <p className="mb-3 text-xs tracking-widest text-[#d8b879]">
               GET IN TOUCH
             </p>
-            <p>Denali, Alaska, USA</p>
+            <p>MIAMI, FLORIDA, USA</p>
           </div>
         </div>
 
