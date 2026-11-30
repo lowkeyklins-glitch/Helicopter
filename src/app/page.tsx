@@ -61,7 +61,7 @@ export default function Home() {
       >
         <div className="mx-auto w-full max-w-7xl py-24">
           <p className="mb-7 text-xs tracking-[0.4em] text-[#d8b879]">
-            ALASKA · DENALI NATIONAL PARK
+            MIAMI · FLORIDA
           </p>
 
           <h1 className="max-w-4xl text-5xl font-light leading-tight sm:text-6xl md:text-8xl">
