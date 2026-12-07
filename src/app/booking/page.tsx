@@ -5,20 +5,20 @@ import { useRouter, useSearchParams } from "next/navigation";
 
 const tours = [
   {
-    id: "denali-discovery",
-    name: "Denali Discovery",
+    id: "miami-discovery",
+    name: "Miami Discovery",
     duration: "45 Minutes",
     price: 800,
   },
   {
-    id: "glacier-experience",
-    name: "Glacier Experience",
+    id: "adventure-experience",
+    name: "Adventure Experience",
     duration: "1 hour 30 Minutes",
     price: 1600,
   },
   {
-    id: "ultimate-denali",
-    name: "Ultimate Denali",
+    id: "ultimate-exeperience",
+    name: " The Ultimate Experince",
     duration: "2 hours",
     price: 2134,
   },
@@ -119,7 +119,7 @@ function BookingForm() {
 
       <section className="bg-[#0b1b2c] px-6 py-20 text-center text-white">
         <p className="text-xs tracking-[0.4em] text-[#d8b879]">
-          YOUR ALASKAN ADVENTURE
+          YOUR FLOEIDAN ADVENTURE
         </p>
 
         <h1 className="mt-5 text-4xl font-light md:text-6xl">
