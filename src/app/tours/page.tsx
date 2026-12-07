@@ -110,7 +110,7 @@ export default function ToursPage() {
             {tours.map((tour, index) => (
               <article
                 key={tour.id}
-                className="grid overflow-hidden bg-white shadow-sm md:grid-cols-2"
+                className="grid grid-cols-2"
               >
                 <div
                   className={`relative min-h-[330px] overflow-hidden ${
