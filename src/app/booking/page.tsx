@@ -7,20 +7,20 @@ const tours = [
   {
     id: "miami-discovery",
     name: "Miami Discovery",
-    duration: "45 Minutes",
+    duration: "1 Hour 15 Minutes",
     price: 800,
   },
   {
     id: "adventure-experience",
     name: "Adventure Experience",
-    duration: "1 hour 30 Minutes",
+    duration: "2 hour 15 Minutes",
     price: 1600,
   },
   {
     id: "ultimate-exeperience",
     name: "The Ultimate Experience",
-    duration: "2 hours",
-    price: 2134,
+    duration: "3 hours 15 minutes",
+    price: 2234,
   },
 ];
 
