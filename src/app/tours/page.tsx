@@ -143,11 +143,6 @@ export default function ToursPage() {
                   <p className="mt-2 text-[10px] font-serif italic text-[#a8874d] sm:text-sm">
                     {tour.subtitle}
                   </p>
-
-                  <p className="mt-3 text-[10px] leading-5 text-gray-600 sm:mt-5 sm:text-sm sm:leading-7">
-                    {tour.description}
-                  </p>
-
                   {/* HIGHLIGHTS */}
                   <div className="mt-4 border-t border-gray-200 pt-3 sm:mt-6 sm:pt-5">
 
