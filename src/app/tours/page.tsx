@@ -10,7 +10,7 @@ const tours = [
     duration: "1 HOUR 15 MINUTES",
     price: 800,
     tag: "MOST POPULAR",
-    image: "/images/4-slide-6.jpg",
+    image: "/images/slide-6.jpg",
     highlights: [
       "Explore the vibrant beauty of Miami",
       "Scenic aerial photography opportunities",
@@ -24,7 +24,7 @@ const tours = [
     duration: "2 HOUR 15 MINUTES",
     price: 1600,
     tag: "SIGNATURE EXPERIENCE",
-    image: "/images/4-slide-2.jpg",
+    image: "/images/slide-2.jpg",
     highlights: [
       "Colourful lifeguard towers",
       "Extended aerial exploration",
@@ -38,7 +38,7 @@ const tours = [
     duration: "3 HOURS 15 MINUTES",
     price: 2234,
     tag: "EXCLUSIVE JOURNEY",
-    image: "/images/3-slide-5.jpg",
+    image: "/images/slide-5.jpg",
     highlights: [
       "Explore Florida's islands",
       "Remarkable Everglades landscapes from above",
