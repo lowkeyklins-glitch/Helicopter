@@ -81,7 +81,7 @@ export default function ToursPage() {
           </nav>
 
           <Link
-            href="/"
+            href="https://lux-aura-eta.vercel.app"
             className="border border-[#d8b879] px-3 py-2 text-[10px] tracking-widest text-[#d8b879] transition hover:bg-[#d8b879] hover:text-[#071321] sm:px-5 sm:py-3 sm:text-xs"
           >
             HOME
