@@ -96,7 +96,7 @@ export default function ToursPage() {
         <div className="mx-auto max-w-7xl">
 
           <div className="mb-10 sm:mb-16">
-            <h1 className="text-3xl font-light sm:text-5xl">
+            <h1 className="text-200xl font-light sm:text-5xl">
               Our Flight Experiences
             </h1>
           </div>
