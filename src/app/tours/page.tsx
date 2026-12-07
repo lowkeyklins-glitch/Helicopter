@@ -11,7 +11,7 @@ const tours = [
     price: 800,
     tag: "MOST POPULAR",
     image: "/images/4-slide-6.jpg",
-       highlights: [
+    highlights: [
       "Explore the vibrant beauty of Miami",
       "Scenic aerial photography opportunities",
       "An unforgettable introduction to Miami",
@@ -25,7 +25,7 @@ const tours = [
     price: 1600,
     tag: "SIGNATURE EXPERIENCE",
     image: "/images/4-slide-2.jpg",
-       highlights: [
+    highlights: [
       "Colourful lifeguard towers",
       "Extended aerial exploration",
       "Remarkable Miami views",
@@ -39,7 +39,7 @@ const tours = [
     price: 2134,
     tag: "EXCLUSIVE JOURNEY",
     image: "/images/3-slide-5.jpg",
-     highlights: [
+    highlights: [
       "Explore Florida's islands",
       "Remarkable Everglades landscapes from above",
       "Our longest sample experience",
@@ -90,18 +90,16 @@ export default function ToursPage() {
         </div>
       </header>
 
-      {/* INTRODUCTION */}
+      {/* FLIGHT EXPERIENCES */}
       <section className="bg-[#f7f6f2] px-4 py-12 text-[#102033] sm:px-6 sm:py-20 lg:py-24">
 
         <div className="mx-auto max-w-7xl">
 
-          <div className="mb-10 flex flex-col justify-between gap-5 sm:mb-16 md:flex-row md:items-end">
-
-            <div>
-              <p className="mt-4 text-3xl font-light sm:text-5xl">
-                Our Flight Experiences
-              </p>
-            </div>
+          <div className="mb-10 sm:mb-16">
+            <h1 className="text-3xl font-light sm:text-5xl">
+              Our Flight Experiences
+            </h1>
+          </div>
 
           {/* THREE-CARD GRID */}
           <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3 lg:gap-8">
@@ -143,6 +141,7 @@ export default function ToursPage() {
                   <p className="mt-2 text-[10px] font-serif italic text-[#a8874d] sm:text-sm">
                     {tour.subtitle}
                   </p>
+
                   {/* HIGHLIGHTS */}
                   <div className="mt-4 border-t border-gray-200 pt-3 sm:mt-6 sm:pt-5">
 
@@ -199,12 +198,6 @@ export default function ToursPage() {
             ))}
 
           </div>
-
-          <p className="mt-10 text-center text-[10px] leading-5 text-gray-500 sm:mt-12 sm:text-xs sm:leading-6">
-            These tour names, descriptions, durations and prices are initial
-            design examples. They must be confirmed by the operating company
-            before bookings or payments are enabled.
-          </p>
 
         </div>
 
