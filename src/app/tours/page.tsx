@@ -11,9 +11,7 @@ const tours = [
     price: 800,
     tag: "MOST POPULAR",
     image: "/images/4-slide-6.jpg",
-    description:
-      "Take in spectacular views of Miami on an unforgettable scenic flight above the beautiful beaches surrounding the city.",
-    highlights: [
+       highlights: [
       "Explore the vibrant beauty of Miami",
       "Scenic aerial photography opportunities",
       "An unforgettable introduction to Miami",
@@ -27,9 +25,7 @@ const tours = [
     price: 1600,
     tag: "SIGNATURE EXPERIENCE",
     image: "/images/4-slide-2.jpg",
-    description:
-      "Soar above Miami's beautiful coastline, taking in turquoise waters, golden beaches and spectacular ocean views.",
-    highlights: [
+       highlights: [
       "Colourful lifeguard towers",
       "Extended aerial exploration",
       "Remarkable Miami views",
@@ -43,9 +39,7 @@ const tours = [
     price: 2134,
     tag: "EXCLUSIVE JOURNEY",
     image: "/images/3-slide-5.jpg",
-    description:
-      "Enjoy an extended aerial adventure designed to showcase the magnificent scale and beauty of Florida.",
-    highlights: [
+     highlights: [
       "Explore Florida's islands",
       "Remarkable Everglades landscapes from above",
       "Our longest sample experience",
@@ -104,21 +98,10 @@ export default function ToursPage() {
           <div className="mb-10 flex flex-col justify-between gap-5 sm:mb-16 md:flex-row md:items-end">
 
             <div>
-              <p className="text-[10px] tracking-[0.3em] text-[#a8874d] sm:text-xs sm:tracking-[0.35em]">
-                FIND YOUR JOURNEY
-              </p>
-
-              <h1 className="mt-4 text-3xl font-light sm:text-5xl">
+              <p className="mt-4 text-3xl font-light sm:text-5xl">
                 Our Flight Experiences
-              </h1>
+              </p>
             </div>
-
-            <p className="max-w-md text-xs leading-6 text-gray-600 sm:text-sm sm:leading-7">
-              Every journey offers a different perspective on the remarkable
-              beauty of Florida. Choose the experience that inspires you.
-            </p>
-
-          </div>
 
           {/* THREE-CARD GRID */}
           <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3 lg:gap-8">
