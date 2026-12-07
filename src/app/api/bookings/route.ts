@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server";
-import { supabaseAdmin } from "../../lib/supabase";
+import { supabaseAdmin } from "../../../lib/supabase";
 
 const tours = {
-  "Denali Discovery": 800,
-  "Glacier Experience": 1600,
-  "Ultimate Denali": 2134,
+  "Miami Discovery": 800,
+  "Adventure Experience": 1600,
+  "The Ultimate Experience": 2234,
 } as const;
 
 export async function POST(request: Request) {
@@ -36,7 +36,7 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate tour
+    // Validate selected tour
     if (
       typeof tour_name !== "string" ||
       !Object.prototype.hasOwnProperty.call(tours, tour_name)
@@ -59,7 +59,7 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate flight date without timezone conversion
+    // Validate flight date
     if (
       typeof tour_date !== "string" ||
       !/^\d{4}-\d{2}-\d{2}$/.test(tour_date)
@@ -72,7 +72,9 @@ export async function POST(request: Request) {
 
     const [year, month, day] = tour_date.split("-").map(Number);
 
-    const selectedDate = new Date(Date.UTC(year, month - 1, day));
+    const selectedDate = new Date(
+      Date.UTC(year, month - 1, day)
+    );
 
     if (
       selectedDate.getUTCFullYear() !== year ||
@@ -100,7 +102,7 @@ export async function POST(request: Request) {
       );
     }
 
-    // Calculate prices
+    // Calculate booking prices
     const pricePerPerson =
       tours[tour_name as keyof typeof tours];
 
@@ -122,8 +124,8 @@ export async function POST(request: Request) {
         customer_name: customer_name.trim(),
         customer_email: customer_email.trim().toLowerCase(),
         customer_phone: customer_phone.trim(),
-        tour_name,
 
+        tour_name,
         tour_date,
         travel_date: tour_date,
 
@@ -149,7 +151,9 @@ export async function POST(request: Request) {
       console.error("Supabase booking error:", error);
 
       return NextResponse.json(
-        { error: "Unable to save your booking. Please try again." },
+        {
+          error: "Unable to save your booking. Please try again.",
+        },
         { status: 500 }
       );
     }
