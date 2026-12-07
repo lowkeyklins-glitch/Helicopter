@@ -133,7 +133,7 @@ function BookingForm() {
 
       <form
         onSubmit={handleSubmit}
-        className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-3"
+        className="mx-auto grid grid-cols-3"
       >
 
         <div className="space-y-8 lg:col-span-2">
@@ -169,7 +169,7 @@ function BookingForm() {
               Flight duration: {tour.duration}
             </p>
 
-            <div className="mt-8 grid gap-6 md:grid-cols-2">
+            <div className="mt-8 grid grid-cols-2">
 
               <div>
                 <label className="block text-sm font-semibold">
